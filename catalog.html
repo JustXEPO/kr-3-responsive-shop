@@ -6,6 +6,7 @@
   <meta name="description" content="Каталог товаров учебного интернет-магазина.">
   <title>Каталог товаров — учебный интернет-магазин SnowForAll</title>
   <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
 </head>
 <body>
   <header class="site-header">
@@ -19,6 +20,9 @@
           </li>
           <li class="site-nav__item">
             <a class="site-nav__link site-nav__link--active" href="catalog.html">Каталог</a>
+          </li>
+          <li class="site-nav__item">
+            <a class="site-nav__link" href="order.html">Заказ</a>
           </li>
           <li class="site-nav__item">
             <a class="site-nav__link" href="contacts.html">Контакты</a>
@@ -99,7 +103,7 @@
             <img class="product-card__image" src="images/snow-bag.svg" alt="Мешок со снегом">
             <p class="product-card__description">Мешок снега стандартных размеров. Для истинных ценителей натурального снега.</p>
             <p class="product-card__price">Цена: 990 руб.</p>
-            <a class="button button--primary product-card__button" href="index.html#popular">Подробнее</a>
+            <a class="button button--primary product-card__button" href="product-1.html">Подробнее</a>
           </article>
 
           <article class="product-card">
@@ -107,15 +111,27 @@
             <img class="product-card__image" src="images/snow-truck.svg" alt="Грузовик со снегом">
             <p class="product-card__description">Грузовик снега. Отличный вариант для создания снежных гор во дворе.</p>
             <p class="product-card__price">Цена: 14998 руб.</p>
-            <a class="button button--primary product-card__button" href="index.html#popular">Подробнее</a>
+            <a class="button button--primary product-card__button" href="product-2.html">Подробнее</a>
           </article>
 
           <article class="product-card">
             <h3 class="product-card__title">Вагон со снегом</h3>
-            <img class="product-card__image" src="images/snow-wagon.svg" alt="Вагон со снегом">
+            <img
+              src="images/snow-wagon.svg"
+              srcset="images/snow-wagon-480.svg 480w,
+                      images/snow-wagon-640.svg 640w,
+                      images/snow-wagon-960.svg 960w"
+              sizes="(max-width: 639px) 100vw,
+                     (max-width: 1023px) 50vw,
+                     33vw"
+              alt="Вагон со снегом"
+              width="640"
+              height="480"
+              loading="lazy"
+              class="product-card__image">
             <p class="product-card__description">Вагон снега. Для покрытия сада около Вашего дворца хватит с головой.</p>
             <p class="product-card__price">Цена: 200000 руб.</p>
-            <a class="button button--primary product-card__button" href="index.html#order-dialog">Подробнее</a>
+            <a class="button button--primary product-card__button" href="product-3.html">Подробнее</a>
           </article>
 
           <article class="product-card product-card--discount">
@@ -123,7 +139,7 @@
             <img class="product-card__image" src="images/snow-wagons-10.svg" alt="10 вагонов со снегом">
             <p class="product-card__description">10 вагонов снега. Не позвольте глобальному потеплению нарушить ваши планы. Украсьте весь свой район!</p>
             <p class="product-card__price">АКЦИЯ. Цена: 1299900 руб.</p>
-            <a class="button button--primary product-card__button" href="index.html#popular">Подробнее</a>
+            <a class="button button--primary product-card__button" href="product-4.html">Подробнее</a>
           </article>
         </div>
       </section>
