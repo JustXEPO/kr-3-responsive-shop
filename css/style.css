@@ -154,7 +154,7 @@ a:focus-visible {
   padding: var(--space-xl) var(--space-lg);
   background-image:
   linear-gradient(rgba(255, 255, 255, 0.55), rgba(255, 255, 255, 0.55)),
-  url("../images/forest.jpg");
+  url("../images/forest.webp");
   background-size: cover;
   background-position: center;
   border-radius: var(--radius-lg);
